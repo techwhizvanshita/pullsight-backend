@@ -1,9 +1,9 @@
 {
-  "name": "git-inspector-backend",
+  "name": "pullsight-backend",
   "version": "1.0.0",
   "main": "index.js",
-  "repository": "https://github.com/whokartikgambhir/git-inspector-backend.git",
-  "author": "whokartikgambhir <gambhirkartik6@gmail.com>",
+  "repository": "https://github.com/techwhizvanshita/pullsight-backend.git",
+  "author": "techwhizvanshita <vanshita479@gmail.com>",
   "license": "MIT",
   "dependencies": {
     "@octokit/request": "^10.0.2",
