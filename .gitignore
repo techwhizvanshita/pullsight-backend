@@ -1,0 +1,20 @@
+# dependencies
+node_modules
+
+# production
+dist
+
+# Environment variables
+.env
+
+# TypeScript cache
+*.tsbuildinfo
+
+# IDE specific files
+.vscode/
+.idea/
+
+# coverage
+# Code coverage reports
+coverage/
+.nyc_output/
