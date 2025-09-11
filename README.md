@@ -149,7 +149,3 @@ git-inspector-backend/
 See [`AI_USAGE.md`](./AI_USAGE.md) for how AI tools accelerated development and improved code quality.
 
 ---
-
-## 📄 License
-
-MIT © Kartik Gambhir
